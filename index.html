@@ -323,8 +323,8 @@
 #questions {
   background:
     linear-gradient(
-      rgba(253, 253, 251, 0.5),
-      rgba(253, 253, 251, 0.94)
+      rgba(253, 253, 251, 0.9),
+      rgba(253, 253, 251, 0.9)
     ),
     url("Oxford_University_Museum_of_Natural_History,_Oxford,_UK_-_Diliff.jpg")
     center / cover no-repeat;
@@ -367,13 +367,13 @@
     /* ---------- Team: flip cards, two per row ---------- */
     .team-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 28px;
     }
 
     .flip-card {
       position: relative;
-      height: 90%;
+      height: 100%;
       aspect-ratio: 4 / 5;
       perspective: 1200px;
       cursor: pointer;
@@ -472,7 +472,7 @@
     .flip-back .bio {
       margin: 0;
       color: var(--ink);
-      font-size: 0.86rem;
+      font-size: 0.7rem;
       line-height: 1.5;
       text-align: justify;
     }
@@ -876,8 +876,7 @@
         <div class="flip-card" tabindex="0" role="group"
           aria-label="Siena Jobson, PhD student. Tap or hover to read the bio.">
           <div class="flip-inner">
-            <div class="flip-front">
-              <span class="initials" aria-hidden="true">SJ</span>
+            <div class="flip-front" style="background-image: url(siena_photo.jpg);" role="img" aria-label="Photo of Siena Jobson">
               <div class="caption">
                 <h3>Siena Jobson</h3>
                 <p class="role">PhD student</p>
@@ -932,8 +931,8 @@
         <div class="flip-card" tabindex="0" role="group"
           aria-label="Olivia McConnell, PhD candidate. Tap or hover to read the bio.">
           <div class="flip-inner">
-            <div class="flip-front">
-              <span class="initials" aria-hidden="true">OM</span>
+            <div class="flip-front" style="background-image: url(Liv_photo.jpg)" role="img" aria-label="Photo of Olivia McConnell">
+
               <div class="caption">
                 <h3>Olivia McConnell</h3>
                 <p class="role">PhD candidate</p>
